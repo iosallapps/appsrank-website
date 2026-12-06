@@ -8,7 +8,9 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
   if (!btn || !nav) return;
-  function setOpen(open) { nav.classList.toggle('active', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  var ro = (document.documentElement.lang || '').indexOf('ro') === 0;
+  var labels = ro ? ['Deschide meniul', 'Închide meniul'] : ['Open menu', 'Close menu'];
+  function setOpen(open) { nav.classList.toggle('active', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); btn.setAttribute('aria-label', labels[open ? 1 : 0]); }
   btn.addEventListener('click', function () { setOpen(!nav.classList.contains('active')); });
   document.addEventListener('click', function (e) { if (!btn.contains(e.target) && !nav.contains(e.target)) setOpen(false); });
   nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
