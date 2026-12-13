@@ -8,4 +8,210 @@
  <url><loc>https://appsrankapp.com/ro/privacy</loc><lastmod>2026-11-15</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/privacy"/><xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/privacy"/><xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/privacy"/></url>
  <url><loc>https://appsrankapp.com/terms</loc><lastmod>2026-11-15</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/terms"/><xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/terms"/><xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/terms"/></url>
  <url><loc>https://appsrankapp.com/ro/terms</loc><lastmod>2026-11-15</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/terms"/><xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/terms"/><xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/terms"/></url>
+  <url>
+    <loc>https://appsrankapp.com/guides/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ro/ghiduri/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ja/guides/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ko/guides/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/guides/app-store-top-charts-by-country/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/app-store-top-charts-by-country/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/topuri-app-store-pe-tari/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-store-ranking-kunibetsu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-store-gukgabyeol-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/app-store-top-charts-by-country/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ro/ghiduri/topuri-app-store-pe-tari/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/app-store-top-charts-by-country/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/topuri-app-store-pe-tari/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-store-ranking-kunibetsu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-store-gukgabyeol-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/app-store-top-charts-by-country/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ja/guides/app-store-ranking-kunibetsu/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/app-store-top-charts-by-country/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/topuri-app-store-pe-tari/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-store-ranking-kunibetsu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-store-gukgabyeol-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/app-store-top-charts-by-country/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ko/guides/app-store-gukgabyeol-sunwi/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/app-store-top-charts-by-country/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/topuri-app-store-pe-tari/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-store-ranking-kunibetsu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-store-gukgabyeol-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/app-store-top-charts-by-country/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/guides/check-app-store-ranking/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/check-app-store-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/verifica-pozitia-aplicatiei-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-store-sunwi-hwagin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/check-app-store-ranking/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ro/ghiduri/verifica-pozitia-aplicatiei-app-store/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/check-app-store-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/verifica-pozitia-aplicatiei-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-store-sunwi-hwagin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/check-app-store-ranking/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ko/guides/app-store-sunwi-hwagin/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/check-app-store-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/verifica-pozitia-aplicatiei-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-store-sunwi-hwagin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/check-app-store-ranking/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/guides/app-store-ranking-history/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/app-store-ranking-history/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/istoric-clasament-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-store-ranking-suii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/app-store-ranking-history/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ro/ghiduri/istoric-clasament-app-store/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/app-store-ranking-history/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/istoric-clasament-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-store-ranking-suii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/app-store-ranking-history/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ja/guides/app-store-ranking-suii/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/app-store-ranking-history/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/istoric-clasament-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-store-ranking-suii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/app-store-ranking-history/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/guides/top-grossing-apps-app-store/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/top-grossing-apps-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/top-grossing-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-uriage-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-store-maechul-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/top-grossing-apps-app-store/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ro/ghiduri/top-grossing-app-store/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/top-grossing-apps-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/top-grossing-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-uriage-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-store-maechul-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/top-grossing-apps-app-store/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ja/guides/app-uriage-ranking/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/top-grossing-apps-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/top-grossing-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-uriage-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-store-maechul-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/top-grossing-apps-app-store/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ko/guides/app-store-maechul-sunwi/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/top-grossing-apps-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/top-grossing-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-uriage-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-store-maechul-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/top-grossing-apps-app-store/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/guides/most-downloaded-apps-app-store/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/most-downloaded-apps-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/cele-mai-descarcate-aplicatii/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-download-su-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-download-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/most-downloaded-apps-app-store/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ro/ghiduri/cele-mai-descarcate-aplicatii/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/most-downloaded-apps-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/cele-mai-descarcate-aplicatii/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-download-su-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-download-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/most-downloaded-apps-app-store/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ja/guides/app-download-su-ranking/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/most-downloaded-apps-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/cele-mai-descarcate-aplicatii/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-download-su-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-download-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/most-downloaded-apps-app-store/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ko/guides/app-download-sunwi/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/most-downloaded-apps-app-store/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/cele-mai-descarcate-aplicatii/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://appsrankapp.com/ja/guides/app-download-su-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://appsrankapp.com/ko/guides/app-download-sunwi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/most-downloaded-apps-app-store/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/guides/app-store-category-rankings/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/app-store-category-rankings/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/top-jocuri-app-store-pe-categorii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/app-store-category-rankings/"/>
+  </url>
+  <url>
+    <loc>https://appsrankapp.com/ro/ghiduri/top-jocuri-app-store-pe-categorii/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsrankapp.com/guides/app-store-category-rankings/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://appsrankapp.com/ro/ghiduri/top-jocuri-app-store-pe-categorii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsrankapp.com/guides/app-store-category-rankings/"/>
+  </url>
 </urlset>

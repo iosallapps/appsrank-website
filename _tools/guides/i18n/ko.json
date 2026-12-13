@@ -1,0 +1,73 @@
+{
+ "ui": {
+  "skip": "본문으로 건너뛰기",
+  "updated": "업데이트",
+  "date": "2026년 12월 13일",
+  "cta_h2": "App Store 차트를 <em>iPhone에서 바로.</em>",
+  "cta_lede": "AppsRank는 164개국의 무료, 유료, 매출 차트를 계정 없이 보여 줘요. 무료로 다운로드할 수 있어요.",
+  "download": "App Store에서 다운로드",
+  "more_guides": "다른 가이드",
+  "read_guide": "가이드 읽기",
+  "crumb_guides": "가이드",
+  "crumb_aria": "탐색 경로",
+  "langs_label": "다른 언어",
+  "langs_aria": "언어",
+  "nav": "가이드",
+  "og_alt": "iPhone에 표시된 AppsRank 앱 아이콘과 App Store 차트 화면"
+ },
+ "chrome": {
+  "Features": "기능",
+  "Guides": "가이드",
+  "Privacy": "개인정보",
+  "Terms": "약관",
+  "Support": "지원",
+  "Open menu": "메뉴 열기",
+  "Main": "메인",
+  "Explore": "둘러보기",
+  "Home": "홈",
+  "More apps by Visto Apps": "Visto Apps의 다른 앱",
+  "Legal": "법적 고지",
+  "Privacy Policy": "개인정보 처리방침",
+  "Terms of Use": "이용 약관",
+  "Track App Store rankings in 160+ countries. Built for developers.": "160개 이상 국가의 App Store 순위를 추적하세요. 개발자를 위해 만들었어요.",
+  "&copy; 2026 Visto Apps, the brand of Darius Cirjan": "&copy; 2026 Visto Apps, Darius Cirjan의 브랜드",
+  "App Store is a service mark of Apple Inc. Ranking data provided by iTunes.": "App Store는 Apple Inc.의 서비스 마크입니다. 순위 데이터는 iTunes에서 제공합니다.",
+  "Made by Visto Apps": "Visto Apps 제작"
+ },
+ "index": {
+  "title": "AppsRank 가이드: 앱스토어 순위와 차트",
+  "desc": "앱스토어 순위 확인, 국가별 차트, 매출 순위, 앱 다운로드 순위를 단계별로 쉽게 정리한 AppsRank 가이드예요.",
+  "h1": "앱스토어 순위 가이드",
+  "lede": "사람들이 가장 많이 찾는 앱스토어 순위 질문에 단계별로 쉽게 답해요. 각 가이드는 Apple이 이미 무료로 보여 주는 것부터 시작해서, AppsRank로 iPhone에서 확인하는 방법까지 알려 드려요."
+ },
+ "guides": {
+  "app-store-top-charts-by-country": {
+   "slug": "app-store-gukgabyeol-sunwi",
+   "title": "국가별 앱스토어 순위 보는 법",
+   "desc": "미국 앱스토어 순위, 일본 앱스토어 순위 등 다른 나라의 앱스토어 순위를 Apple 웹사이트와 iPhone에서 무료로 보는 방법이에요.",
+   "h1": "국가별 앱스토어 순위 보는 법",
+   "card": "국가 코드만 바꾸면 어느 나라의 앱스토어 순위든 볼 수 있어요."
+  },
+  "check-app-store-ranking": {
+   "slug": "app-store-sunwi-hwagin",
+   "title": "앱스토어 순위 확인 방법",
+   "desc": "내 앱의 앱스토어 순위 확인 방법. 차트, 국가, 카테고리별 앱 순위 확인을 Apple 웹사이트와 iPhone에서 무료로 해 보세요.",
+   "h1": "앱스토어 순위 확인 방법",
+   "card": "앱 하나의 순위를 차트, 국가, 카테고리별로 확인하는 방법이에요."
+  },
+  "top-grossing-apps-app-store": {
+   "slug": "app-store-maechul-sunwi",
+   "title": "앱스토어 매출 순위 보는 법",
+   "desc": "앱스토어 매출 순위 보는 법. 게임 매출 순위와 미국, 일본 등 국가별 매출 차트를 iPhone에서 무료로 확인하세요.",
+   "h1": "앱스토어 매출 순위 보는 법",
+   "card": "Apple 웹 차트에는 없는 매출 차트를 164개국에서 보는 방법이에요."
+  },
+  "most-downloaded-apps-app-store": {
+   "slug": "app-download-sunwi",
+   "title": "앱 다운로드 순위: 지금 1위 앱 찾기",
+   "desc": "앱 다운로드 순위, 한국과 전세계에서 지금 1위인 앱은? Apple이 공개하는 무료 차트로 앱 스토어 다운로드 순위를 확인하세요.",
+   "h1": "앱 다운로드 순위: 지금 1위인 앱 찾기",
+   "card": "Apple은 다운로드 수를 공개하지 않아요. 가장 가까운 공개 답은 무료 차트예요."
+  }
+ }
+}

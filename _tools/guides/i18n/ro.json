@@ -1,0 +1,82 @@
+{
+  "order": [
+    "most-downloaded-apps-app-store",
+    "app-store-category-rankings",
+    "app-store-top-charts-by-country",
+    "top-grossing-apps-app-store",
+    "check-app-store-ranking",
+    "app-store-ranking-history"
+  ],
+  "ui": {
+    "skip": "Sari la conținutul principal",
+    "updated": "Actualizat",
+    "date": "13 decembrie 2026",
+    "cta_h2": "Topurile App Store, <em>pe iPhone.</em>",
+    "cta_lede": "AppsRank îți arată topurile Gratuite, Plătite și Încasări în 164 de țări, fără cont. Descărcarea este gratuită.",
+    "download": "Descarcă din App Store",
+    "more_guides": "Alte ghiduri",
+    "read_guide": "Citește ghidul",
+    "crumb_guides": "Ghiduri",
+    "crumb_aria": "Fir de navigare",
+    "langs_label": "Și în",
+    "langs_aria": "Limbi",
+    "nav": "Ghiduri",
+    "og_alt": "Iconița AppsRank și ecranul cu topurile App Store pe un iPhone"
+  },
+  "index": {
+    "title": "Ghiduri AppsRank: topuri și clasamente App Store",
+    "desc": "Ghiduri pas cu pas: cele mai descărcate aplicații, top jocuri App Store, topuri pe țări, top grossing, poziția unei aplicații și istoricul ei.",
+    "h1": "Ghiduri despre clasamentele App Store",
+    "lede": "Răspunsuri clare, pas cu pas, la cele mai căutate întrebări despre topurile App Store. Fiecare ghid începe cu ce îți arată Apple gratuit, apoi cum faci același lucru pe iPhone cu AppsRank."
+  },
+  "home_section": {
+    "eyebrow": "Ghiduri",
+    "h2": "Întrebări despre topurile App Store, <em>cu răspuns.</em>",
+    "lede": "Ajutor pas cu pas pentru cele mai căutate întrebări despre clasamente, cu varianta gratuită de la Apple mai întâi.",
+    "all": "Toate ghidurile"
+  },
+  "guides": {
+    "app-store-top-charts-by-country": {
+      "slug": "topuri-app-store-pe-tari",
+      "title": "Topuri App Store pe țări: cum le vezi gratuit",
+      "desc": "Vezi topurile App Store din orice țară gratuit, pe site-ul Apple: codurile de țară corecte și cum răsfoiești topurile tuturor țărilor pe iPhone.",
+      "h1": "Cum vezi topurile App Store din altă țară",
+      "card": "Paginile de topuri ale Apple merg pentru orice țară, dacă știi codul. Iată cum, plus varianta pe iPhone."
+    },
+    "check-app-store-ranking": {
+      "slug": "verifica-pozitia-aplicatiei-app-store",
+      "title": "Cum verifici poziția unei aplicații în App Store",
+      "desc": "Află pe ce loc e o aplicație în App Store: caut-o gratuit în topul și categoria potrivite sau urmărește-i clasamentul general și pe categorie pe iPhone.",
+      "h1": "Cum verifici poziția unei aplicații în App Store",
+      "card": "În ce top cauți, de ce pare că lipsește o aplicație și cum îi afli locul în câteva secunde."
+    },
+    "app-store-ranking-history": {
+      "slug": "istoric-clasament-app-store",
+      "title": "Istoric clasament App Store: cum îl urmărești",
+      "desc": "Apple arată doar topurile de azi. Află cum construiești istoricul clasamentului App Store al unei aplicații, de mână sau pe iPhone, și cum îl citești.",
+      "h1": "Cum obții istoricul clasamentului unei aplicații în App Store",
+      "card": "Apple nu păstrează topurile vechi. Cum înregistrezi locul unei aplicații în timp și cum citești tendința."
+    },
+    "top-grossing-apps-app-store": {
+      "slug": "top-grossing-app-store",
+      "title": "Top grossing App Store: cele mai mari încasări",
+      "desc": "Vezi aplicațiile și jocurile top grossing din App Store, în orice țară, ce măsoară topul de încasări și ce nu îți spune despre o aplicație.",
+      "h1": "Cum vezi aplicațiile top grossing din App Store",
+      "card": "Paginile web ale Apple se opresc la Gratuite și Plătite. Iată unde găsești topul de încasări și ce înseamnă."
+    },
+    "most-downloaded-apps-app-store": {
+      "slug": "cele-mai-descarcate-aplicatii",
+      "title": "Cele mai descărcate aplicații din App Store acum",
+      "desc": "Află care sunt cele mai descărcate aplicații din App Store acum, în România sau în orice țară, și de ce nimeni nu îți arată numărul exact de descărcări.",
+      "h1": "Cum afli care sunt cele mai descărcate aplicații din App Store",
+      "card": "Aplicația de pe locul 1 în orice țară, chiar acum, și ce îți poate spune topul gratuit."
+    },
+    "app-store-category-rankings": {
+      "slug": "top-jocuri-app-store-pe-categorii",
+      "title": "Top jocuri App Store și topuri pe categorii",
+      "desc": "Vezi top jocuri App Store și clasamentele pe categorii, de la Jocuri la Productivitate, află locul unei aplicații în categoria ei și de ce contează.",
+      "h1": "Cum vezi top jocuri și topurile pe categorii din App Store",
+      "card": "Fiecare categorie are topurile ei. Cum le deschizi și cum afli locul unei aplicații în categorie."
+    }
+  }
+}

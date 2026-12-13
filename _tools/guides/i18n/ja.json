@@ -1,0 +1,73 @@
+{
+ "ui": {
+  "skip": "メインコンテンツへスキップ",
+  "updated": "更新日",
+  "date": "2026年12月13日",
+  "cta_h2": "App Storeランキングを、<em>iPhoneで。</em>",
+  "cta_lede": "AppsRankなら、164か国の無料・有料・セールスランキングをアカウント登録なしで見られます。ダウンロードは無料です。",
+  "download": "App Storeからダウンロード",
+  "more_guides": "ほかのガイド",
+  "read_guide": "ガイドを読む",
+  "crumb_guides": "ガイド",
+  "crumb_aria": "パンくずリスト",
+  "langs_label": "ほかの言語",
+  "langs_aria": "言語",
+  "nav": "ガイド",
+  "og_alt": "AppsRankのアイコンと、iPhoneに表示されたApp Storeランキングの画面"
+ },
+ "chrome": {
+  "Features": "機能",
+  "Guides": "ガイド",
+  "Privacy": "プライバシー",
+  "Terms": "利用規約",
+  "Support": "サポート",
+  "Open menu": "メニューを開く",
+  "Main": "メイン",
+  "Explore": "コンテンツ",
+  "Home": "ホーム",
+  "More apps by Visto Apps": "Visto Appsのほかのアプリ",
+  "Legal": "法的情報",
+  "Privacy Policy": "プライバシーポリシー",
+  "Terms of Use": "利用規約",
+  "Track App Store rankings in 160+ countries. Built for developers.": "160か国以上のApp Storeランキングを追跡。開発者のためのアプリです。",
+  "&copy; 2026 Visto Apps, the brand of Darius Cirjan": "&copy; 2026 Visto Apps（Darius Cirjanのブランド）",
+  "App Store is a service mark of Apple Inc. Ranking data provided by iTunes.": "App StoreはApple Inc.のサービスマークです。ランキングデータはiTunesが提供しています。",
+  "Made by Visto Apps": "Visto Apps制作"
+ },
+ "index": {
+  "title": "App Storeランキングのガイド｜AppsRank",
+  "desc": "App Storeランキングの国別の見方、アプリの売上ランキング、ダウンロード数ランキング、順位の推移を、手順ごとにわかりやすく解説します。",
+  "h1": "App Storeランキングのガイド",
+  "lede": "App Storeランキングについてよく検索される疑問に、手順を追ってわかりやすく答えます。各ガイドでは、まずAppleが無料で公開している情報を紹介し、続いてAppsRankを使ったiPhoneでの方法を説明します。"
+ },
+ "guides": {
+  "app-store-top-charts-by-country": {
+   "slug": "app-store-ranking-kunibetsu",
+   "title": "App Storeランキングを国別に見る方法",
+   "desc": "App Storeランキングを国別に見る方法。Appleのサイトで国コードを変える見方と、iPhoneで世界164か国のランキングを見る方法を解説します。",
+   "h1": "App Storeランキングを国別に見る方法",
+   "card": "日本やアメリカなど、世界各国のApp Storeランキングをブラウザでも、iPhoneでも確認できます。"
+  },
+  "top-grossing-apps-app-store": {
+   "slug": "app-uriage-ranking",
+   "title": "アプリ売上ランキング（セルラン）の見方",
+   "desc": "アプリ売上ランキング（セルラン）をiPhoneで見る方法。日本や世界164か国のセールスランキングを、ゲームなどのカテゴリ別に無料で確認できます。",
+   "h1": "アプリ売上ランキング（セルラン）の見方",
+   "card": "App Storeのセールスランキングが何を示すのか、国別・ゲーム別にどう見るのかを解説します。"
+  },
+  "most-downloaded-apps-app-store": {
+   "slug": "app-download-su-ranking",
+   "title": "アプリのダウンロード数ランキングを見る方法",
+   "desc": "アプリのダウンロード数ランキングを知る方法。Appleはダウンロード数を公開していないため、日本や世界の無料ランキングを目安にする見方を解説します。",
+   "h1": "アプリのダウンロード数ランキングを見る方法",
+   "card": "Appleはダウンロード数を公開していません。いま1位のアプリを国ごとに調べる方法と、累計に公式の数字がない理由を説明します。"
+  },
+  "app-store-ranking-history": {
+   "slug": "app-store-ranking-suii",
+   "title": "App Storeランキングの推移を記録する方法",
+   "desc": "App Storeランキングの推移を残す方法。Appleは過去の順位を公開していないため、手作業で記録する方法とiPhoneで自動記録する方法を解説します。",
+   "h1": "App Storeランキングの推移を記録する方法",
+   "card": "過去の順位はAppleには残りません。今日から順位の推移を記録して、グラフで読み解く方法を紹介します。"
+  }
+ }
+}

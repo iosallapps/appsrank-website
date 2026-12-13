@@ -33,7 +33,7 @@
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/img/phone-charts.webp" as="image" type="image/webp" fetchpriority="high">
-    <link rel="stylesheet" href="/styles.css?v=20261206a">
+    <link rel="stylesheet" href="/styles.css?v=20261213a">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"AppsRank","description":"Track App Store rankings in 160+ countries. See live top charts, follow your apps and competitors, and get rank alerts. Free on iPhone and iPad.","operatingSystem":"iOS 17.0 or later","applicationCategory":"DeveloperApplication","inLanguage":"en","url":"https://appsrankapp.com/","image":"https://appsrankapp.com/img/icon.webp","downloadUrl":"https://apps.apple.com/app/id6762045370","installUrl":"https://apps.apple.com/app/id6762045370","screenshot":["https://appsrankapp.com/img/phone-charts.webp","https://appsrankapp.com/img/phone-detail.webp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Visto Apps","url":"https://vistoapps.com","founder":{"@type":"Person","name":"Darius Cirjan"}},"publisher":{"@type":"Organization","name":"Visto Apps","url":"https://vistoapps.com","founder":{"@type":"Person","name":"Darius Cirjan"}}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AppsRank","url":"https://appsrankapp.com/","inLanguage":["en","ro"],"publisher":{"@type":"Organization","name":"Visto Apps","url":"https://vistoapps.com","founder":{"@type":"Person","name":"Darius Cirjan"}}}</script>
 </head>
@@ -46,7 +46,7 @@
             <button class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
-            <nav aria-label="Main"><ul class="nav-links"><li><a href="/#features">Features</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li><li><a href="/support">Support</a></li><li><a class="lang-btn" href="/ro/" hreflang="ro">RO</a></li></ul></nav>
+            <nav aria-label="Main"><ul class="nav-links"><li><a href="/#features">Features</a></li><li><a href="/guides/" data-guides>Guides</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li><li><a href="/support">Support</a></li><li><a class="lang-btn" href="/ro/" hreflang="ro">RO</a></li></ul></nav>
         </div>
     </header>
     <main id="main">
@@ -85,6 +85,24 @@
             </div>
         </div>
     </section>
+    <!--guides:start-->
+        <section id="guides" class="guides-teaser" aria-labelledby="guides-title">
+            <div class="container">
+                <span class="section-label">Guides</span>
+                <h2 id="guides-title">App Store chart questions, <em>answered.</em></h2>
+                <p class="section-intro">Step by step help for the ranking questions people search for most, with Apple&#x27;s free way first.</p>
+            <div class="guide-cards">
+                <a class="guide-card" href="/guides/app-store-top-charts-by-country/"><h3>How to see App Store top charts by country</h3><p>Apple&#x27;s own chart pages work for any country once you know the code. Here is how, plus the iPhone way.</p><span class="guide-more" aria-hidden="true">Read the guide</span></a>
+                <a class="guide-card" href="/guides/check-app-store-ranking/"><h3>How to check an app&#x27;s App Store ranking</h3><p>Which chart to look in, why an app seems missing, and how to read its rank in seconds.</p><span class="guide-more" aria-hidden="true">Read the guide</span></a>
+                <a class="guide-card" href="/guides/app-store-ranking-history/"><h3>How to get an app&#x27;s App Store ranking history</h3><p>Apple keeps no past charts. How to record an app&#x27;s rank over time and read the trend.</p><span class="guide-more" aria-hidden="true">Read the guide</span></a>
+                <a class="guide-card" href="/guides/top-grossing-apps-app-store/"><h3>How to see the top grossing apps on the App Store</h3><p>Apple&#x27;s web charts stop at Top Free and Top Paid. Here is where Top Grossing lives and what it means.</p><span class="guide-more" aria-hidden="true">Read the guide</span></a>
+                <a class="guide-card" href="/guides/most-downloaded-apps-app-store/"><h3>How to find the most downloaded apps on the App Store</h3><p>The number 1 app in any country right now, and what the Top Free chart can and cannot tell you.</p><span class="guide-more" aria-hidden="true">Read the guide</span></a>
+                <a class="guide-card" href="/guides/app-store-category-rankings/"><h3>How to see App Store rankings by category</h3><p>Every category has its own charts. How to open them and find an app&#x27;s category rank.</p><span class="guide-more" aria-hidden="true">Read the guide</span></a>
+            </div>
+                <p class="guides-all"><a href="/guides/">All guides</a></p>
+            </div>
+        </section>
+        <!--guides:end-->
     </main>
     <footer>
         <div class="container">
@@ -93,6 +111,7 @@
                 <div class="footer-section"><h4>Explore</h4><ul>
                     <li><a href="/">Home</a></li>
                     <li><a href="/#features">Features</a></li>
+                    <li><a href="/guides/" data-guides>Guides</a></li>
                     <li><a href="/support">Support</a></li>
                     <li><a href="https://apps.apple.com/app/apple-store/id6762045370?pt=127986706&ct=home-en&mt=8">App Store</a></li>
                     <li><a href="https://vistoapps.com/apps.html">More apps by Visto Apps</a></li></ul></div>
