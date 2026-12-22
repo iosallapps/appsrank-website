@@ -27,7 +27,7 @@ SRC = ROOT / "_tools" / "guides"
 BASE = "https://appsrankapp.com"
 APP_ID = "6762045370"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
-CSS_V = "20261221a"
+CSS_V = "20261222a"
 JS_V = "20261206b"
 LASTMOD = "2026-12-13"
 ORG_ID = "https://vistoapps.com/#org"
@@ -362,8 +362,6 @@ def render(lang, title, desc, url, alts, graph, crumbs, article, og_type, curren
     <meta name="theme-color" content="#301e5d" data-scrolled="#0b0716">
     <link rel="icon" type="image/webp" href="/img/icon.webp">
     <link rel="apple-touch-icon" href="/img/icon.webp">
-    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/styles.css?v={CSS_V}">
     <script type="application/ld+json">{ld}</script>
 </head>
