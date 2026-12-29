@@ -19,6 +19,7 @@ Same recipe as topoxyapp.com/_tools/build_guides.py.
 """
 import html
 import json
+import math
 import re
 from pathlib import Path
 
@@ -27,7 +28,7 @@ SRC = ROOT / "_tools" / "guides"
 BASE = "https://appsrankapp.com"
 APP_ID = "6762045370"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
-CSS_V = "20261229a"
+CSS_V = "20261229b"
 JS_V = "20261206b"
 LASTMOD = "2026-12-13"
 ORG_ID = "https://vistoapps.com/#org"
@@ -52,42 +53,36 @@ GUIDES = {
         "desc": "See the App Store top charts of any country for free on Apple's website, the country codes to use, and how to browse every country's charts on iPhone.",
         "h1": "How to see App Store top charts by country",
         "card": "Apple's own chart pages work for any country once you know the code. Here is how, plus the iPhone way.",
-        "ct": "g-charts-country",
     },
     "check-app-store-ranking": {
         "title": "How to Check an App's App Store Ranking",
         "desc": "Check where an app ranks on the App Store: find it in the right chart and category for free, or track its overall and category rank on iPhone.",
         "h1": "How to check an app's App Store ranking",
         "card": "Which chart to look in, why an app seems missing, and how to read its rank in seconds.",
-        "ct": "g-check-rank",
     },
     "app-store-ranking-history": {
         "title": "App Store Ranking History: How to Track It",
         "desc": "Apple shows only today's charts. Learn how to build an App Store ranking history for any app, by hand or on iPhone, and how to read the chart.",
         "h1": "How to get an app's App Store ranking history",
         "card": "Apple keeps no past charts. How to record an app's rank over time and read the trend.",
-        "ct": "g-rank-history",
     },
     "top-grossing-apps-app-store": {
         "title": "Top Grossing Apps on the App Store: How to See Them",
         "desc": "See the top grossing apps and games on the App Store in any country, learn what the Top Grossing chart measures, and what it does not tell you.",
         "h1": "How to see the top grossing apps on the App Store",
         "card": "Apple's web charts stop at Top Free and Top Paid. Here is where Top Grossing lives and what it means.",
-        "ct": "g-top-grossing",
     },
     "most-downloaded-apps-app-store": {
         "title": "Most Downloaded Apps on the App Store Right Now",
         "desc": "Find the number 1 and the most downloaded apps on the App Store right now in any country, and why no one can show you exact download numbers.",
         "h1": "How to find the most downloaded apps on the App Store",
         "card": "The number 1 app in any country right now, and what the Top Free chart can and cannot tell you.",
-        "ct": "g-most-downloaded",
     },
     "app-store-category-rankings": {
         "title": "App Store Category Rankings: Top Charts by Category",
         "desc": "See App Store rankings by category, from Games to Productivity, find an app's category rank, and learn why it often matters more than the overall chart.",
         "h1": "How to see App Store rankings by category",
         "card": "Every category has its own charts. How to open them and find an app's category rank.",
-        "ct": "g-category-rank",
     },
 }
 EN_UI = {
@@ -186,6 +181,9 @@ def alternates(slug):
     return alts + [("x-default", guide_url(slug, "en"))]
 
 
+GUIDE_CT = "web-guide"
+
+
 def store_link(ct):
     assert len(ct) <= 40, ct
     return f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=127986706&amp;ct={ct}&amp;mt=8"
@@ -234,9 +232,9 @@ def patch_site_pages():
 
 
 # ---------- header and footer for guide pages ----------
-def site_chrome(lang, current, slug, ct):
+def site_chrome(lang, current, slug):
     """Header and footer of the support page of en or ro. The EN/RO button points to the same
-    guide in the other language, the footer App Store link carries this page's own ct token.
+    guide in the other language.
     Other languages take the English chrome with its labels translated and the button removed."""
     src = ROOT / ("ro/support.html" if lang == "ro" else "support.html")
     page = src.read_text()
@@ -244,7 +242,7 @@ def site_chrome(lang, current, slug, ct):
     for tag in ("header", "footer"):
         block = page[page.index(f"<{tag}>"):page.index(f"</{tag}>") + len(f"</{tag}>")]
         block = block.replace(' aria-current="page"', "")
-        block, n = re.subn(r"([?&](?:amp;)?ct=)[^&\"]+", lambda m: m.group(1) + ct + ("-ft" if tag == "footer" else ""), block)
+        block, n = re.subn(r"([?&](?:amp;)?ct=)[^&\"]+", lambda m: m.group(1) + GUIDE_CT, block)
         assert tag == "header" or n == 1, (lang, tag, n)
         if lang in ("en", "ro"):
             other = "ro" if lang == "en" else "en"
@@ -264,6 +262,7 @@ def site_chrome(lang, current, slug, ct):
         if current:
             gp = guide_path(None, lang)
             block = re.sub(rf'(<a href="{re.escape(gp)}")', r'\1 aria-current="page"', block, count=1)
+        block = BADGE_RE.sub(lambda m: badge_img(lang, int(m.group(1))), block)
         parts.append(block)
     return parts
 
@@ -306,22 +305,29 @@ def lang_switcher(slug, lang):
             f'<ul>{"".join(items)}</ul></nav>')
 
 
-APPLE_SVG = ('<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 17 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/></svg>')
+# Apple's official badge: width at 40px tall (img/badges/app-store-black-<lang>.svg)
+BADGE_WIDTHS = {"ja": 108.85, "ko": 129.7}
+BADGE_RE = re.compile(r'<img src="/img/badges/app-store-black-[\w-]+\.svg" width="\d+" height="(\d+)"[^>]*>')
 
 
-def cta(lang, ct):
+def badge_img(lang, height):
+    width = math.ceil(BADGE_WIDTHS.get(lang, 119.66) * height / 40)
+    return f'<img src="/img/badges/app-store-black-{lang}.svg" width="{width}" height="{height}" alt="{esc(ui(lang)["download"])}">'
+
+
+def cta(lang):
     u = ui(lang)
     return f"""
             <section class="guide-cta" aria-labelledby="cta-title">
                 <h2 id="cta-title">{u["cta_h2"]}</h2>
                 <p>{esc(u["cta_lede"])}</p>
-                <a class="btn-glow" href="{store_link(ct)}" rel="noopener">{APPLE_SVG}<span>{esc(u["download"])}</span></a>
+                <a class="store-badge" href="{store_link(GUIDE_CT)}" rel="noopener">{badge_img(lang, 52)}</a>
             </section>"""
 
 
-def render(lang, title, desc, url, alts, graph, crumbs, article, og_type, current, slug, ct):
+def render(lang, title, desc, url, alts, graph, crumbs, article, og_type, current, slug):
     check_meta(title, desc, lang)
-    header, footer = site_chrome(lang, current, slug, ct)
+    header, footer = site_chrome(lang, current, slug)
     u = ui(lang)
     alt_links = "\n".join(f'    <link rel="alternate" hreflang="{h}" href="{a}">' for h, a in alts)
     others = [LOCALE[l] for l, _ in alts if l not in ("x-default", lang)]
@@ -406,12 +412,11 @@ def build_lang(lang):
         url = guide_url(slug, lang)
         body = localize_links((SRC / lang / f"{slug}.html").read_text().strip(), lang)
         others = slugs[i + 1:] + slugs[:i]
-        ct = f'{GUIDES[slug]["ct"]}-{lang.lower()}'
         article = f"""            <h1>{esc(g["h1"])}</h1>
             {updated}
             {lang_switcher(slug, lang)}
 {body}
-{cta(lang, ct)}
+{cta(lang)}
             <section class="guide-related" aria-labelledby="more-title">
                 <h2 id="more-title">{esc(u["more_guides"])}</h2>
             {guide_cards(others, "h3", lang)}
@@ -430,7 +435,7 @@ def build_lang(lang):
         crumbs = [("AppsRank", home), (u["crumb_guides"], guide_url(None, lang)), (g["h1"], url)]
         out = ROOT / guide_path(slug, lang).strip("/") / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(render(lang, g["title"], g["desc"], url, alternates(slug), graph, crumbs, article, "article", False, slug, ct))
+        out.write_text(render(lang, g["title"], g["desc"], url, alternates(slug), graph, crumbs, article, "article", False, slug))
         written.append(out)
 
     gi = GUIDES_INDEX if lang == "en" else I18N[lang]["index"]
@@ -439,7 +444,7 @@ def build_lang(lang):
             {lang_switcher(None, lang)}
             <p class="guide-lede">{esc(gi["lede"])}</p>
             {guide_cards(slugs, "h2", lang)}
-{cta(lang, "guides-" + lang.lower())}"""
+{cta(lang)}"""
     graph = [{"@type": "CollectionPage", "@id": url + "#page", "url": url, "name": gi["title"], "inLanguage": lang,
               "publisher": {"@id": ORG_ID},
               "mainEntity": {"@type": "ItemList", "itemListElement": [
@@ -448,7 +453,7 @@ def build_lang(lang):
     out = ROOT / guide_path(None, lang).strip("/") / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(render(lang, gi["title"], gi["desc"], url, alternates(None), graph,
-                          [("AppsRank", home), (u["crumb_guides"], url)], article, "website", True, None, "guides-" + lang.lower()))
+                          [("AppsRank", home), (u["crumb_guides"], url)], article, "website", True, None))
     written.append(out)
     return written
 
@@ -511,8 +516,6 @@ def patch_llms():
 def main():
     for slug, g in GUIDES.items():
         check_meta(g["title"], g["desc"], "en")
-    cts = [g["ct"] for g in GUIDES.values()]
-    assert len(set(cts)) == len(cts)
     patch_site_pages()
     written = []
     for lang in guide_langs():

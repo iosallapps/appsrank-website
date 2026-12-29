@@ -2,7 +2,7 @@
 """QA for the built guides.   python3 _tools/check_guides.py
 Checks every guide page (and the two home pages) for: em/en dashes in visible text, the words
 Pro/Premium, prices, competitor-free store links, JSON-LD that parses, title and description
-lengths, unique ct tokens of at most 40 characters, internal links that resolve, reciprocal
+lengths, one ct token per page type, internal links that resolve, reciprocal
 hreflang, no <header>/<footer> inside the article, competitor brand names, and local src paths."""
 import html
 import json
@@ -90,8 +90,8 @@ for p in pages + homes:
     for ct in re.findall(r"[?&](?:amp;)?ct=([^&\"]+)", doc):
         if len(ct) > 40:
             err(p, f"ct too long: {ct}")
-        if ct in cts and cts[ct] != p:
-            err(p, f"ct {ct} also on {cts[ct].relative_to(ROOT)}")
+        if ct not in ("web-home", "web-guide", "web-tool", "web-legal", "web-support", "web-about"):
+            err(p, f"unknown ct {ct}")
         cts[ct] = p
     for href in re.findall(r'(?:href|src)="(/[^"]*)"', doc):
         if not resolve(href):

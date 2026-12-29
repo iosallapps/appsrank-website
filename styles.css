@@ -328,15 +328,17 @@ footer { position: relative; margin-top: 20px; background: rgba(6, 3, 16, .6); b
   .guides-teaser .guide-cards { margin-left: -12px; margin-right: -12px; }
 }
 
-/* App Store button in the header wherever the menu is collapsed. */
-.header-cta { display: none; flex: none; min-height: 40px; padding: 0 16px; font-size: 14.5px; white-space: nowrap; }
+/* Apple's official App Store badge. */
+.store-badge { display: inline-flex; flex: none; border-radius: 8px; transition: transform .2s var(--ease); }
+.store-badge:hover { transform: translateY(-1px); }
+.store-badge img { display: block; max-width: none; }
+.cta-buttons { align-items: center; }
+.cta-buttons > a.store-badge { flex: 0 0 auto; }
 @media (max-width: 900px) {
   header .container { gap: 10px; }
-  .header-cta { display: inline-flex; }
   .mobile-menu-btn { order: 1; }
 }
-@media (max-width: 360px) {
-  header .logo { gap: 8px; font-size: 19px; }
-  header .container { gap: 8px; }
-  .header-cta { padding: 0 11px; font-size: 13.5px; }
+/* The header badge keeps its 40px on the narrowest phones; the wordmark makes room for it. */
+@media (max-width: 374px) {
+  header .logo { font-size: 0; gap: 0; }
 }
