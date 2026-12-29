@@ -27,7 +27,7 @@ SRC = ROOT / "_tools" / "guides"
 BASE = "https://appsrankapp.com"
 APP_ID = "6762045370"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
-CSS_V = "20261222a"
+CSS_V = "20261229a"
 JS_V = "20261206b"
 LASTMOD = "2026-12-13"
 ORG_ID = "https://vistoapps.com/#org"
@@ -244,7 +244,7 @@ def site_chrome(lang, current, slug, ct):
     for tag in ("header", "footer"):
         block = page[page.index(f"<{tag}>"):page.index(f"</{tag}>") + len(f"</{tag}>")]
         block = block.replace(' aria-current="page"', "")
-        block, n = re.subn(r"([?&](?:amp;)?ct=)[^&\"]+", lambda m: m.group(1) + ct + "-ft", block)
+        block, n = re.subn(r"([?&](?:amp;)?ct=)[^&\"]+", lambda m: m.group(1) + ct + ("-ft" if tag == "footer" else ""), block)
         assert tag == "header" or n == 1, (lang, tag, n)
         if lang in ("en", "ro"):
             other = "ro" if lang == "en" else "en"

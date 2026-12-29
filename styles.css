@@ -327,3 +327,16 @@ footer { position: relative; margin-top: 20px; background: rgba(6, 3, 16, .6); b
   .guides-teaser { padding: 46px 0; }
   .guides-teaser .guide-cards { margin-left: -12px; margin-right: -12px; }
 }
+
+/* App Store button in the header wherever the menu is collapsed. */
+.header-cta { display: none; flex: none; min-height: 40px; padding: 0 16px; font-size: 14.5px; white-space: nowrap; }
+@media (max-width: 900px) {
+  header .container { gap: 10px; }
+  .header-cta { display: inline-flex; }
+  .mobile-menu-btn { order: 1; }
+}
+@media (max-width: 360px) {
+  header .logo { gap: 8px; font-size: 19px; }
+  header .container { gap: 8px; }
+  .header-cta { padding: 0 11px; font-size: 13.5px; }
+}
